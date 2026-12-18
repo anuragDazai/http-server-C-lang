@@ -1,0 +1,14 @@
+# Compiled output
+*.exe
+*.o
+*.obj
+*.dll
+*.a
+
+# IDE and editor files
+.vscode/
+.vs/
+
+# Windows
+Thumbs.db
+Desktop.ini
